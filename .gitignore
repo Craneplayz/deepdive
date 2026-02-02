@@ -1,0 +1,14 @@
+*.pyc
+uv.lock
+*.csv
+*.ini
+*.pdf
+.DS_Store
+__pycache__/
+requirements.txt
+**_models/
+**_output_feature_plots/
+**.egg-info/
+.venv/
+build/
+**_simulations/

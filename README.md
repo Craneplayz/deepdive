@@ -70,6 +70,3 @@ The working directory and number of CPUs can be directly adjusted in the command
 ```
 python run_dd_config.py your_path/config_file.ini -wd your_path -cpu 10 plot_features -n_sims 100
 ```
-
-
-
